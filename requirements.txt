@@ -1,4 +1,5 @@
-crewai==0.28.8
-crewai_tools==0.1.6
-langchain_community==0.0.29
+crewai==0.152.0
+crewai_tools==0.59.0
+langchain_community==0.3.27
 python-dotenv
+PyYAML>=6.0
