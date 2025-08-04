@@ -1,0 +1,192 @@
+preferred_cloud: AWS
+multi_cloud: false
+sso: Okta
+message_bus: Kafka
+on_premise_required: false
+data_security_standards:
+  - SOC2
+  - ISO 27001
+preferred_compute:
+  - Lambda
+  - ECS Fargate
+database_preference: PostgreSQL
+region_compliance:
+  - US
+  - EU
+preferred_ci_cd: GitHub Actions
+logging_monitoring: CloudWatch
+preferred_storage: S3
+networking: VPC
+api_management: API Gateway
+backup_strategy: Automated Backups
+disaster_recovery: Multi-AZ
+cost_management: AWS Budgets
+access_control: IAM
+preferred_language: typescript
+preferred_framework: Node.js
+preferred_devops_tools:
+  - Terraform
+  - Docker
+preferred_ide: Visual Studio Code
+preferred_version_control: Git
+preferred_testing_framework: Jest
+preferred_package_manager: npm
+preferred_code_quality: ESLint
+preferred_collaboration_tools:
+  - Slack
+  - Confluence
+preferred_documentation: Markdown
+preferred_project_management: Jira
+preferred_security_tools:
+  - AWS Inspector
+  - Snyk
+preferred_data_storage: DynamoDB
+preferred_api_protocol: REST
+preferred_authentication: OAuth2
+preferred_notification_system: SNS
+preferred_load_balancer: Application Load Balancer
+preferred_content_delivery: CloudFront
+preferred_search_service: Elasticsearch
+preferred_queue_service: SQS
+preferred_event_streaming: Kinesis
+preferred_machine_learning: SageMaker
+preferred_container_registry: ECR
+preferred_serverless_framework: Serverless Framework
+preferred_infrastructure_as_code: CloudFormation
+preferred_api_gateway: AWS API Gateway
+preferred_service_mesh: AWS App Mesh
+preferred_logging_framework: Fluentd
+preferred_monitoring_framework: Prometheus
+preferred_alerting_framework: PagerDuty
+preferred_caching_service: ElastiCache
+preferred_data_lake: AWS Lake Formation
+preferred_data_warehouse: Redshift
+preferred_data_pipeline: AWS Data Pipeline
+preferred_data_visualization: QuickSight
+preferred_identity_management: AWS IAM Identity Center
+preferred_secret_management: AWS Secrets Manager
+preferred_configuration_management: AWS Systems Manager
+preferred_network_security: AWS WAF
+preferred_compliance_tools:
+  - AWS Config
+  - AWS Security Hub
+preferred_cost_optimization: AWS Cost Explorer
+preferred_training_platform: AWS Training and Certification
+preferred_support_plan: AWS Business Support
+preferred_analytics_service: AWS Glue
+preferred_mobile_backend: AWS Amplify
+preferred_edge_computing: AWS Lambda@Edge
+preferred_integration_service: AWS Step Functions
+preferred_dev_environment: AWS Cloud9
+preferred_api_versioning: Semantic Versioning
+preferred_code_review: GitHub Pull Requests
+preferred_feature_flagging: LaunchDarkly
+preferred_user_interface: React
+preferred_mobile_framework: React Native
+preferred_data_format: JSON
+preferred_data_transfer: AWS DataSync
+preferred_data_encryption: AWS KMS
+preferred_data_access: AWS Lake Formation
+preferred_data_catalog: AWS Glue Data Catalog
+preferred_data_governance: AWS Data Governance
+preferred_data_quality: AWS Data Quality
+preferred_data_masking: AWS Data Masking
+preferred_data_archiving: AWS Glacier
+preferred_data_retention: AWS Data Retention Policies
+preferred_data_sharing: AWS Data Exchange
+preferred_data_sync: AWS DataSync
+preferred_data_ingestion: AWS Kinesis Data Firehose
+preferred_data_processing: AWS Glue ETL
+preferred_data_science: AWS SageMaker Studio
+preferred_data_modeling: AWS Glue DataBrew
+preferred_data_scoring: AWS SageMaker Autopilot
+preferred_data_exploration: AWS Athena
+preferred_data_cataloging: AWS Glue Data Catalog
+preferred_data_lineage: AWS Glue Data Lineage
+preferred_data_observability: AWS Data Observability
+preferred_data_security: AWS Data Security
+preferred_data_privacy: AWS Data Privacy
+preferred_data_compliance: AWS Data Compliance
+preferred_data_classification: AWS Data Classification
+preferred_data_retention_policy: AWS Data Retention Policies
+preferred_data_backup: AWS Backup
+preferred_data_recovery: AWS Disaster Recovery
+preferred_data_architecture: AWS Data Architecture
+preferred_data_integration: AWS Data Integration
+preferred_data_management: AWS Data Management
+preferred_data_operations: AWS Data Operations
+preferred_data_strategy: AWS Data Strategy
+preferred_data_governance_framework: AWS Data Governance Framework
+preferred_data_lifecycle: AWS Data Lifecycle Management
+preferred_data_access_control: AWS Data Access Control
+preferred_data_audit: AWS Data Audit
+preferred_data_monitoring: AWS Data Monitoring
+preferred_data_alerting: AWS Data Alerting
+preferred_data_visualization_tool: AWS QuickSight
+preferred_data_reporting: AWS Data Reporting
+preferred_data_insights: AWS Data Insights
+preferred_data_migration: AWS Database Migration Service
+preferred_data_archiving_service: AWS Glacier
+preferred_data_storage_service: AWS S3
+preferred_data_processing_service: AWS Glue
+preferred_data_analysis: AWS Athena
+preferred_data_science_service: AWS SageMaker
+preferred_data_engineering: AWS Glue DataBrew
+preferred_data_quality_service: AWS Data Quality
+preferred_data_security_service: AWS Data Security
+preferred_data_privacy_service: AWS Data Privacy
+preferred_data_compliance_service: AWS Data Compliance
+preferred_data_classification_service: AWS Data Classification
+preferred_data_retention_service: AWS Data Retention Policies
+preferred_data_backup_service: AWS Backup
+preferred_data_recovery_service: AWS Disaster Recovery
+preferred_data_architecture_service: AWS Data Architecture
+preferred_data_integration_service: AWS Data Integration
+preferred_data_management_service: AWS Data Management
+preferred_data_operations_service: AWS Data Operations
+preferred_data_strategy_service: AWS Data Strategy
+preferred_data_governance_service: AWS Data Governance Service
+preferred_data_lifecycle_service: AWS Data Lifecycle Management
+preferred_data_access_control_service: AWS Data Access Control
+preferred_data_audit_service: AWS Data Audit
+preferred_data_monitoring_service: AWS Data Monitoring
+preferred_data_alerting_service: AWS Data Alerting
+preferred_data_visualization_service: AWS QuickSight
+preferred_data_reporting_service: AWS Data Reporting
+preferred_data_insights_service: AWS Data Insights
+preferred_data_migration_service: AWS Database Migration Service
+preferred_data_archiving_service: AWS Glacier
+preferred_data_storage_service: AWS S3
+preferred_data_processing_service: AWS Glue
+preferred_data_analysis_service: AWS Athena
+preferred_data_science_service: AWS SageMaker
+preferred_data_engineering_service: AWS Glue DataBrew
+preferred_data_quality_service: AWS Data Quality
+preferred_data_security_service: AWS Data Security
+preferred_data_privacy_service: AWS Data Privacy
+preferred_data_compliance_service: AWS Data Compliance
+preferred_data_classification_service: AWS Data Classification
+preferred_data_retention_service: AWS Data Retention Policies
+preferred_data_backup_service: AWS Backup
+preferred_data_recovery_service: AWS Disaster Recovery
+preferred_data_architecture_service: AWS Data Architecture
+preferred_data_integration_service: AWS Data Integration
+preferred_data_management_service: AWS Data Management
+preferred_data_operations_service: AWS Data Operations
+preferred_data_strategy_service: AWS Data Strategy
+preferred_data_governance_service: AWS Data Governance Service
+preferred_data_lifecycle_service: AWS Data Lifecycle Management
+preferred_data_access_control_service: AWS Data Access Control
+preferred_data_audit_service: AWS Data Audit
+preferred_data_monitoring_service: AWS Data Monitoring
+preferred_data_alerting_service: AWS Data Alerting
+preferred_data_visualization_tool_service: AWS QuickSight
+preferred_data_reporting_service: AWS Data Reporting
+preferred_data_insights_service: AWS Data Insights
+preferred_data_migration_service: AWS Database Migration Service
+preferred_data_archiving_service: AWS Glacier
+preferred_data_processing_service: AWS Glue
+preferred_data_analysis_service: AWS Athena
+preferred_data_science_service: AWS SageMaker
+preferred_data_engineering_service: AWS Glue DataBrew
+preferred_data_quality_service: AWS Data Quality
