@@ -5,6 +5,7 @@ An AI-powered architecture analysis tool that uses CrewAI to analyze business re
 ## Overview
 
 This application leverages a crew of AI agents to:
+
 - Analyze business requirements and extract structured architectural insights
 - Interpret organizational preferences and constraints
 - Generate architectural requirements in JSON format
@@ -12,6 +13,7 @@ This application leverages a crew of AI agents to:
 - Provide a foundation for enterprise architecture decisions
 
 The system uses two specialized AI agents:
+
 1. **Enterprise Architect Analyst** - Extracts domain-driven, functional, and technical architecture requirements
 2. **Org Preference Interpreter** - Interprets how organization-specific architectural constraints shape design decisions
 
@@ -105,7 +107,8 @@ OPENAI_API_KEY=your_openai_api_key_here
 
 The application requires two input files:
 
-1. **Business Requirements** (`input/business_requirements.md`): 
+1. **Business Requirements** (`input/business_requirements.md`):
+
    - Update this file with your specific business requirements
    - Follow the existing format with sections for functional and non-functional requirements
 
@@ -128,6 +131,7 @@ python main.py
 ```
 
 The application now includes an interactive CLI that will:
+
 1. Validate your environment setup
 2. Show input file summaries
 3. Prompt for confirmation before starting
@@ -137,6 +141,7 @@ The application now includes an interactive CLI that will:
 ### Expected Output
 
 The application will:
+
 1. Start the Architecture Analysis Crew
 2. Process the business requirements using the Enterprise Architect Analyst
 3. Analyze organizational preferences using the Org Preference Interpreter
@@ -149,6 +154,7 @@ The application will:
 ### Sample Output Files
 
 #### `output/architecture_requirements.json`
+
 ```json
 {
   "functionalRequirements": [...],
@@ -163,9 +169,11 @@ The application will:
 ```
 
 #### `output/org_constraints.md`
+
 A Markdown document summarizing organizational constraints and their architectural implications.
 
 #### `output/architecture_synthesis.md`
+
 A comprehensive synthesis document combining requirements and constraints into unified recommendations.
 
 ## Customization
@@ -173,12 +181,14 @@ A comprehensive synthesis document combining requirements and constraints into u
 ### Modifying AI Agent Prompts
 
 Update the prompt files in the `prompts/` directory to customize agent behavior:
+
 - `enterprise_requirement_analyst.txt`: Customize the enterprise analyst's approach
 - `org_preference_interpreter.txt`: Modify the organizational preference analysis
 
 ### Adding New Agents or Tasks
 
 Modify `src/architectAgent.py` to:
+
 - Add new agents with specific roles
 - Create additional tasks for more detailed analysis
 - Extend the crew workflow
@@ -186,6 +196,7 @@ Modify `src/architectAgent.py` to:
 ### Configuration Options
 
 Edit `src/config.py` to customize:
+
 - AI model settings (temperature, max tokens)
 - Agent behavior (memory, iterations)
 - Output formatting preferences
@@ -201,23 +212,43 @@ Edit `src/config.py` to customize:
 ### Common Issues
 
 1. **Import Error**: If you see `ModuleNotFoundError: No module named 'src.crew_setup'`
+
    - The import in `main.py` should reference `src.architectAgent` instead
    - Update the import statement accordingly
 
-2. **API Key Issues**:
+2. **Process Parameter Error**: If you see `Input should be 'sequential' or 'hierarchical'`
+
+   - This is fixed in the latest version
+   - Ensure you're using the updated `architectAgent.py`
+
+3. **File Reading Issues**: If agents have trouble reading input files
+
+   - The system now includes file content directly in task descriptions
+   - Ensure input files exist and are readable
+   - Check file permissions
+
+4. **API Key Issues**:
+
    - Ensure your `.env` file is properly configured
    - Verify your API key is valid and has sufficient credits
 
-3. **Missing Output Directory**:
+5. **Missing Output Directory**:
+
    - Create the output directory manually: `mkdir -p output`
 
-4. **File Not Found Errors**:
+6. **File Not Found Errors**:
+
    - Ensure input files exist in the `input/` directory
    - Check file paths in the agent configuration
+
+7. **CrewAI Version Compatibility**:
+   - Use the exact versions specified in `requirements.txt`
+   - Run `pip install -r requirements.txt --force-reinstall` if needed
 
 ### Debugging
 
 Run with verbose output to see detailed agent interactions:
+
 - The agents are already configured with `verbose=True`
 - Check the console output for detailed execution logs
 
@@ -236,6 +267,7 @@ Run with verbose output to see detailed agent interactions:
 ## Support
 
 For issues and questions:
+
 - Check the troubleshooting section above
 - Review CrewAI documentation: https://docs.crewai.com/
 - Open an issue in the repository
