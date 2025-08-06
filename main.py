@@ -31,12 +31,12 @@ logger = logging.getLogger(__name__)
 def print_banner():
     """Print application banner."""
     banner = """
-    ╔══════════════════════════════════════════════════════════════╗
-    ║                    Architecture Agent AI                     ║
-    ║                                                              ║
-    ║  AI-powered architecture analysis using CrewAI framework    ║
-    ║  Analyzing business requirements & organizational constraints ║
-    ╚══════════════════════════════════════════════════════════════╝
+    ╔════════════════════════════════════════════════════════════════╗
+    ║                    Architecture Agent AI                       ║
+    ║                                                                ║
+    ║  AI-powered architecture analysis using CrewAI framework       ║
+    ║  Analyzing business requirements & organizational constraints  ║
+    ╚════════════════════════════════════════════════════════════════╝
     """
     print(banner)
 

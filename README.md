@@ -50,7 +50,14 @@ architecture-agent-ai/
 └── output/                        # Generated outputs (created at runtime)
     ├── architecture_requirements.json
     ├── org_constraints.md
-    └── architecture_synthesis.md
+    ├── architecture_synthesis.md
+    ├── deployment_components.json
+    ├── cloud_deployment_diagram.drawio
+    ├── c4_model.json
+    ├── c4_level1_context_diagram.drawio
+    ├── c4_level2_container_diagram.drawio
+    ├── c4_level3_component_diagram.drawio
+    └── c4_level4_code_diagram.drawio
 ```
 
 ## Prerequisites
@@ -149,7 +156,14 @@ The application will:
    - `architecture_requirements.json`: Structured architectural requirements
    - `org_constraints.md`: Organizational constraints and implications
    - `architecture_synthesis.md`: Unified architectural recommendations
-5. Pause for manual review before completing
+   - `deployment_components.json`: Cloud deployment structure
+   - `cloud_deployment_diagram.drawio`: AWS deployment diagram
+   - `c4_model.json`: Complete C4 model data
+   - `c4_level1_context_diagram.drawio`: C4 Context diagram (people and systems)
+   - `c4_level2_container_diagram.drawio`: C4 Container diagram (applications and databases)
+   - `c4_level3_component_diagram.drawio`: C4 Component diagram (internal structure)
+   - `c4_level4_code_diagram.drawio`: C4 Code diagram (UML class details)
+5. Provide comprehensive architectural documentation and visual diagrams
 
 ### Sample Output Files
 
